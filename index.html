@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Birthday Zovaa ❤️</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      height:100vh;
+      overflow:hidden;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#ff4b91,#ff8fb1);
+      position:relative;
+    }
+
+    .page{
+      position:absolute;
+      width:90%;
+      max-width:850px;
+      background:white;
+      padding:30px;
+      border-radius:30px;
+      text-align:center;
+      box-shadow:0 0 35px rgba(0,0,0,0.3);
+      display:none;
+      animation:fade 1s ease;
+      z-index:10;
+    }
+
+    .active{
+      display:block;
+    }
+
+    img{
+      width:260px;
+      height:320px;
+      object-fit:cover;
+      border-radius:25px;
+      margin-bottom:20px;
+      box-shadow:0 0 25px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      color:#ff0055;
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:26px;
+      color:#333;
+      line-height:1.8;
+    }
+
+    button{
+      margin-top:25px;
+      padding:15px 35px;
+      border:none;
+      border-radius:50px;
+      background:#ff0055;
+      color:white;
+      font-size:20px;
+      cursor:pointer;
+    }
+
+    .heart{
+      position:absolute;
+      top:-10%;
+      color:white;
+      animation:fall linear infinite;
+      opacity:0.8;
+    }
+
+    @keyframes fade{
+
+      from{
+        opacity:0;
+        transform:scale(0.8);
+      }
+
+      to{
+        opacity:1;
+        transform:scale(1);
+      }
+
+    }
+
+    @keyframes fall{
+
+      0%{
+        transform:translateY(-10vh) rotate(0deg);
+      }
+
+      100%{
+        transform:translateY(120vh) rotate(360deg);
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <script>
+
+    for(let i=0;i<80;i++){
+
+      let heart=document.createElement("div");
+
+      heart.classList.add("heart");
+
+      heart.innerHTML="❤️";
+
+      heart.style.left=Math.random()*100+"vw";
+
+      heart.style.fontSize=(15+Math.random()*30)+"px";
+
+      heart.style.animationDuration=(3+Math.random()*6)+"s";
+
+      document.body.appendChild(heart);
+
+    }
+
+  </script>
+
+  <!-- PAGE 1 -->
+
+  <div class="page active">
+
+    <img src="WhatsApp Image 2026-05-07 at 23.15.33.jpeg">
+
+    <h1>Happy Birthday ❤️</h1>
+
+    <p>
+      Happy Birthday To You 🎂❤️
+    </p>
+
+    <button onclick="nextPage(0)">
+      Click Here ❤️
+    </button>
+
+  </div>
+
+  <!-- PAGE 2 -->
+
+  <div class="page">
+
+    <img src="WhatsApp Image 2026-05-07 at 23.15.34.jpeg">
+
+    <h1>Happy Birthday Baccha ❤️</h1>
+
+    <p>
+      Tu meri zindagi ho ❤️
+    </p>
+
+    <button onclick="nextPage(1)">
+      Next ❤️
+    </button>
+
+  </div>
+
+  <!-- PAGE 3 -->
+
+  <div class="page">
+
+    <img src="WhatsApp Image 2026-05-07 at 23.15.35.jpeg">
+
+    <h1>Happy Birthday Zovaa ❤️</h1>
+
+    <p>
+      Tu meri puri kaynaat ho ❤️
+    </p>
+
+    <button onclick="nextPage(2)">
+      Next ❤️
+    </button>
+
+  </div>
+
+  <!-- PAGE 4 -->
+
+  <div class="page">
+
+    <img src="WhatsApp Image 2026-05-07 at 23.15.33.jpeg">
+
+    <h1>Meri Jaan ❤️</h1>
+
+    <p>
+      Tu mera sab kuch ho ❤️
+    </p>
+
+    <button onclick="nextPage(3)">
+      Next ❤️
+    </button>
+
+  </div>
+
+  <!-- FINAL PAGE -->
+
+  <div class="page">
+
+    <img src="WhatsApp Image 2026-05-07 at 23.15.34.jpeg">
+
+    <h1>🎂 Happy Birthday Again 🎂</h1>
+
+    <p>
+      I Love You So Much Forever ❤️✨
+    </p>
+
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+
+    let pages=document.querySelectorAll(".page");
+
+    function nextPage(current){
+
+      pages[current].classList.remove("active");
+
+      pages[current+1].classList.add("active");
+
+    }
+
+  </script>
+
+</body>
+</html>
